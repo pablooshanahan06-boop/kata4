@@ -16,3 +16,19 @@ src/main/java/software/ulpgc/katas/
 │   └── server/       # Endpoints REST Javalin (/hola, /fibonacci)
 ├── ServerMain.java   # Punto de entrada del servidor (puerto 8080)
 └── ClientMain.java   # Punto de entrada del cliente consumidor
+
+
+
+Endpoints Disponibles
+GET /hola?name=<nombre> — Devuelve un saludo en texto plano.
+
+GET /fibonacci?count=<n> — Devuelve en formato JSON los primeros n términos de la serie de Fibonacci (0 <= n <= 50).
+
+Cómo Ejecutar
+Arrancar el servidor ejecutando software.ulpgc.katas.ServerMain.
+
+Ejecutar el cliente software.ulpgc.katas.ClientMain (opcionalmente configurando la variable de entorno SERVICE_BASE_URL).
+
+Vídeo de Presentación
+Ver demostración y explicación de la Kata 4
+https://drive.google.com/file/d/1hS1tMpvVqI-GhdeasROEJRTXHKdjFVrN/view?usp=sharing
